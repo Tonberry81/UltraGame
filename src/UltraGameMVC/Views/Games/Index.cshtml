@@ -1,0 +1,24 @@
+﻿@model List<Game>
+
+<h1>Games List</h1>
+<table class="table table-bordered table-striped">
+    <thead>
+    <tr>
+        <th>
+            Game Title
+        </th>
+        <th>
+            Price
+        </th>
+    </tr>
+    </thead>
+    <tbody>
+        @foreach (var obj in Model.OrderBy(u=>u.Title))
+        {
+            <tr>
+                <td>@obj.Title</td>
+                <td>@obj.Price</td>
+            </tr>
+        }
+    </tbody>
+</table>

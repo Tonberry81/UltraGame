@@ -1,4 +1,4 @@
-namespace UltraGame.Models
+namespace UltraGameMVC.Models
 {
     public class ErrorViewModel
     {
